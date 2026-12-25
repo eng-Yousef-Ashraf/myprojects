@@ -1,0 +1,132 @@
+{
+  "app_name": "ستار تيك",
+  "auth": {
+    "register_title": "إنشاء حساب",
+    "register_subtitle": "انضم إلى ستار تيك لشراء ومقارنة الأجهزة الموثقة.",
+    "full_name": "الاسم الكامل",
+    "full_name_hint": "مثال: جون دو",
+    "email": "البريد الإلكتروني",
+    "email_hint": "مثال: john.mclean@examplepetstore.com",
+    "phone_number": "رقم الهاتف",
+    "phone_number_hint": "مثال: +254712345678",
+    "password": "كلمة المرور",
+    "password_hint": "8 أحرف على الأقل",
+    "already_have_account": "لديك حساب بالفعل؟ ",
+    "sign_in": "تسجيل الدخول",
+    "login_title": "مرحباً بعودتك",
+    "login_subtitle": "سجل الدخول لتتبع الطلبات وحفظ الأجهزة.",
+    "forgot_password_link": "نسيت؟",
+    "continue_with_google": "المتابعة باستخدام جوجل",
+    "new_to_startech": "جديد في ستار تيك؟ ",
+    "create_account_link": "إنشاء حساب",
+    "forgot_password_title": "هل نسيت كلمة المرور؟",
+    "forgot_password_subtitle": "أدخل بريدك الإلكتروني وسنرسل لك رابط إعادة التعيين.",
+    "send_reset_link": "إرسال رابط إعادة التعيين",
+    "back_to_sign_in": "← العودة إلى تسجيل الدخول"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "search": "البحث",
+    "assistant": "المساعد",
+    "wishlist": "المفضلة",
+    "profile": "الملف الشخصي"
+  },
+  "home": {
+    "cart": "العربة",
+    "ai_card_title": "اسأل ستار تيك ذكاء اصطناعي",
+    "ai_card_subtitle": "صف ميزانيتك، وااحتياجاتك من الكاميرا والبطارية - سأجد لك أفضل القوائم.",
+    "ai_card_button": "ابدأ الدردشة",
+    "weekly_deals": "عروض الأسبوع",
+    "weekly_deals_subtitle": "خصم يصل إلى 30٪",
+    "ends_in": "ينتهي في",
+    "shop_deals": "تسوق العروض",
+    "featured_devices": "الأجهزة المميزة",
+    "see_all": "عرض الكل",
+    "categories": {
+      "phones": "هواتف",
+      "laptops": "لابتوبات",
+      "tablets": "تابلت",
+      "audio": "صوتيات",
+      "wearables": "ملبوسات",
+      "accessories": "إكسسوارات"
+    }
+  },
+  "search": {
+    "title": "البحث",
+    "hint": "ابحث عن الهواتف واللابتوبات والإكسسوارات...",
+    "recent": "عمليات البحث الأخيرة",
+    "trending": "الرائج الآن",
+    "ai_prompt_title": "لست متأكداً مما تختار؟",
+    "ai_prompt_subtitle": "اطلب ترشيحات من ستار تيك ذكاء اصطناعي.",
+    "categories": "الفئات",
+    "shop_by_condition": "تسوق حسب الحالة",
+    "no_results": "لم يتم العثور على نتائج",
+    "clear_all": "مسح الكل",
+    "new_desc": "مغلف بضمان كامل",
+    "used_desc": "مستعمل ومختبر",
+    "refurbished_desc": "مجدد من قبل البائعين"
+  },
+  "wishlist": {
+    "title": "المفضلة",
+    "empty": "قائمة الأمنيات الخاصة بك فارغة",
+    "start_shopping": "ابدأ التسوق",
+    "item_count": "{count} محفوظات"
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "account": "الحساب",
+    "orders": "طلباتي",
+    "settings": "الإعدادات",
+    "logout": "تسجيل الخروج",
+    "language": "اللغة",
+    "dark_mode": "الوضع الداكن"
+  },
+  "cart": {
+    "title": "العربة",
+    "empty": "عربة التسوق الخاصة بك فارغة",
+    "checkout": "إتمام الشراء",
+    "total": "الإجمالي",
+    "subtotal": "المجموع الفرعي",
+    "shipping": "الشحن"
+  },
+  "ai": {
+    "title": "ذكاء ستار تيك",
+    "online": "مساعد التسوّق · متصل الآن",
+    "looking": "عن ماذا تبحث؟",
+    "sub-looking": "أخبرني بميزانيتك واحتياجاتك — وسأبحث في\n عروض StarTech المتاحة الآن.",
+    "greeting": "كيف يمكنني مساعدتك اليوم؟",
+    "ask_me": "اسألني أي شيء عن الأجهزة",
+    "type_message": "اسأل عن الهواتف، الميزانية، الكاميرا…",
+    "send": "إرسال",
+    "suggestions": {
+      "best_phones": "أفضل الهواتف بأقل من 20 ألف جنيه",
+      "gaming_laptops": "لابتوبات ألعاب للطلاب",
+      "battery_life": "أجهزة بأفضل عمر للبطارية"
+    }
+  },
+  "device_details": {
+    "title": "التفاصيل",
+    "specifications": "المواصفات",
+    "description": "الوصف",
+    "add_to_cart": "أضف إلى العربة",
+    "buy_now": "اشترِ الآن",
+    "condition": "الحالة",
+    "price": "السعر"
+  },
+  "deals": {
+    "title": "العروض",
+    "all_deals": "كل العروض",
+    "expiring_soon": "تنتهي قريباً"
+  },
+  "common": {
+    "new": "جديد",
+    "used": "مستعمل",
+    "refurb": "مجدد",
+    "refurbished": "مجدد",
+    "egp": "ج.م",
+    "apply": "تطبيق",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "devices_count": "{} أجهزة"
+  }
+}

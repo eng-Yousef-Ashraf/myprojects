@@ -1,0 +1,140 @@
+{
+  "app_name": "StarTech",
+  "auth": {
+    "register_title": "Create account",
+    "register_subtitle": "Join StarTech to buy and compare verified devices.",
+    "full_name": "Full name",
+    "full_name_hint": "ex: John Doe",
+    "email": "Email",
+    "email_hint": "ex: john@gmail.com",
+    "phone_number": "Phone number",
+    "phone_number_hint": "ex: +254712345678",
+    "password": "Password",
+    "password_hint": "Min. 8 characters",
+    "already_have_account": "Already have an account? ",
+    "sign_in": "Sign in",
+    "login_title": "Welcome back",
+    "login_subtitle": "Sign in to track orders and save devices.",
+    "forgot_password_link": "Forgot?",
+    "continue_with_google": "Continue with Google",
+    "new_to_startech": "New to StarTech?  ",
+    "create_account_link": "Create an account",
+    "forgot_password_title": "Forgot password?",
+    "forgot_password_subtitle": "Enter your email and we’ll send a reset link.",
+    "send_reset_link": "Send reset link",
+    "back_to_sign_in": "←  Back to sign in"
+  },
+  "nav": {
+    "home": "Home",
+    "search": "Search",
+    "assistant": "Assistant",
+    "wishlist": "Wishlist",
+    "profile": "Profile"
+  },
+  "home": {
+    "cart": "Cart",
+    "ai_card_title": "Ask StarTech AI",
+    "ai_card_subtitle": "Describe your budget, camera and battery needs — I’ll find the best listings.",
+    "ai_card_button": "Start chat",
+    "weekly_deals": "WEEKLY DEALS",
+    "weekly_deals_subtitle": "Up to 30% off",
+    "ends_in": "Ends in",
+    "shop_deals": "Shop deals",
+    "featured_devices": "Featured devices",
+    "see_all": "See all",
+    "categories": {
+      "phones": "Phones",
+      "laptops": "Laptops",
+      "tablets": "Tablets",
+      "audio": "Audio",
+      "wearables": "Wearables",
+      "accessories": "Accessories"
+    }
+  },
+  "search": {
+    "title": "Search",
+    "hint": "Search phones, laptops, accessories…",
+    "recent": "Recent searches",
+    "trending": "Trending now",
+    "ai_prompt_title": "Not sure what to pick?",
+    "ai_prompt_subtitle": "Ask StarTech AI for recommendations.",
+    "categories": "Categories",
+    "shop_by_condition": "Shop by condition",
+    "no_results": "No results found",
+    "clear_all": "Clear all",
+    "new_desc": "Sealed with full warranty",
+    "used_desc": "Pre-owned and tested",
+    "refurbished_desc": "Restored by sellers"
+  },
+  "wishlist": {
+    "title": "Wishlist",
+    "empty": "Your wishlist is empty",
+    "start_shopping": "Start shopping",
+    "item_count": "{count} saved"
+  },
+  "profile": {
+    "title": "Profile",
+    "account": "Account",
+    "orders": "My Orders",
+    "settings": "Settings",
+    "logout": "Logout",
+    "language": "Language",
+    "dark_mode": "Dark Mode",
+    "personal_info": "Personal Information",
+    "shipping_address": "Shipping Address",
+    "payment_methods": "Payment Methods"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty",
+    "checkout": "Checkout",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "summary": "Order Summary"
+  },
+  "ai": {
+    "title": "StarTech AI",
+    "online": "Shopping assistant · online",
+    "looking": "What are you looking for?",
+    "sub-looking": "Tell me your budget and needs — I’ll search\n live StarTech listings.",
+    "greeting": "How can I help you today?",
+    "ask_me": "Ask me anything about devices",
+    "type_message": "Ask about phones, budget, camera…",
+    "send": "Send",
+    "suggestions": {
+      "best_phones": "Best phones under 20k",
+      "gaming_laptops": "Gaming laptops for students",
+      "battery_life": "Devices with best battery life"
+    }
+  },
+  "device_details": {
+    "title": "Details",
+    "specifications": "Specifications",
+    "description": "Description",
+    "add_to_cart": "Add to Cart",
+    "buy_now": "Buy Now",
+    "condition": "Condition",
+    "price": "Price",
+    "reviews": "Reviews",
+    "related_products": "Related Products"
+  },
+  "deals": {
+    "title": "Deals",
+    "all_deals": "All Deals",
+    "expiring_soon": "Expiring Soon",
+    "featured_deals": "Featured Deals"
+  },
+  "common": {
+    "new": "New",
+    "used": "Used",
+    "refurb": "Refurb.",
+    "refurbished": "Refurbished",
+    "egp": "EGP",
+    "apply": "Apply",
+    "cancel": "Cancel",
+    "save": "Save",
+    "remove": "Remove",
+    "devices_count": "{} devices"
+  }
+}

@@ -50,4 +50,6 @@ class AppColors {
   static const accessoriesBg = Color(0xFFE8E6DE);
   static const lightError = Color(0xFFE5484D);
   static const darkError = Color(0xFFFF6B70);
+  static const lightErrorBorder=Color(0xFFF5C2C4);
+  static const darkErrorBorder=Color(0xFF5A2A2E);
 }

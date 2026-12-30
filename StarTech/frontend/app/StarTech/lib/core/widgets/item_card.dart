@@ -35,25 +35,26 @@ class ItemCard extends StatelessWidget {
             child: Image.asset(image, fit: BoxFit.contain,width: 37.w,height: 75.h),
           ),
           SizedBox(width: 12.w),
-          Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            spacing: 4.h,
-            children: [
-              Text(title, style: AppStyles.semiBold14Text(context)),
-              Container(
-                padding: EdgeInsets.symmetric(horizontal: 10.w, vertical: 4.h),
-                decoration: BoxDecoration(
-                  color: condition=='New'?colors.successSoft:condition=='Used'?colors.warningSoft:colors.primaryColorSoft,
-                  borderRadius: BorderRadius.circular(100.r),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              spacing: 4.h,
+              children: [
+                Text(title, style: AppStyles.semiBold14Text(context)),
+                Container(
+                  padding: EdgeInsets.symmetric(horizontal: 10.w, vertical: 4.h),
+                  decoration: BoxDecoration(
+                    color: condition=='New'?colors.successSoft:condition=='Used'?colors.warningSoft:colors.primaryColorSoft,
+                    borderRadius: BorderRadius.circular(100.r),
+                  ),
+                  child: Text(condition, style: AppStyles.semiBold12Success(context).copyWith(
+                    color: condition=='New'?colors.success:condition=='Used'?colors.warning:colors.primaryColor,
+                  )),
                 ),
-                child: Text(condition, style: AppStyles.semiBold12Success(context).copyWith(
-                  color: condition=='New'?colors.success:condition=='Used'?colors.warning:colors.primaryColor,
-                )),
-              ),
-              Text(price,style: AppStyles.bold15Text(context))
-            ],
+                Text(price,style: AppStyles.bold15Text(context))
+              ],
+            ),
           ),
-          Spacer(),
           child!
         ]
       ),

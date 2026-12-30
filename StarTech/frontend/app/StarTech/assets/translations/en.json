@@ -74,15 +74,18 @@
   },
   "profile": {
     "title": "Profile",
-    "account": "Account",
-    "orders": "My Orders",
-    "settings": "Settings",
-    "logout": "Logout",
+    "orders": "My orders",
+    "logout": "Sign out",
     "language": "Language",
-    "dark_mode": "Dark Mode",
-    "personal_info": "Personal Information",
     "shipping_address": "Shipping Address",
-    "payment_methods": "Payment Methods"
+    "payment_methods": "Payment Methods",
+    "sign_in": "Sign in",
+    "sign_in_subtitle": "Sign in to access your account.",
+    "edit": "Edit",
+    "addresses": "Addresses",
+    "push_notifications": "Push notifications",
+    "english": "English",
+    "arabic": "Arabic"
   },
   "cart": {
     "title": "Cart",
@@ -90,8 +93,12 @@
     "checkout": "Checkout",
     "total": "Total",
     "subtotal": "Subtotal",
-    "shipping": "Shipping",
-    "summary": "Order Summary"
+    "shipping": "Delivery",
+    "summary": "Order Summary",
+    "promo_code": "Promo code",
+    "apply": "Apply",
+    "discount": "Discount",
+    "free": "Free"
   },
   "ai": {
     "title": "StarTech AI",

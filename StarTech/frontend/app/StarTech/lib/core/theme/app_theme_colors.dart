@@ -22,6 +22,7 @@ class AppThemeColors extends ThemeExtension<AppThemeColors> {
   final Color borderAi;
   final Color aiSoft;
   final Color error;
+  final Color errorBorder;
 
 
 
@@ -46,6 +47,7 @@ class AppThemeColors extends ThemeExtension<AppThemeColors> {
     required this.borderAi,
     required this.aiSoft,
     required this.error,
+    required this.errorBorder
   });
 
   @override
@@ -70,6 +72,7 @@ class AppThemeColors extends ThemeExtension<AppThemeColors> {
     Color? borderAi,
     Color? aiSoft,
     Color? error,
+    Color? errorBorder
   }) {
     return AppThemeColors(
       bgColor: bgColor ?? this.bgColor,
@@ -92,6 +95,7 @@ class AppThemeColors extends ThemeExtension<AppThemeColors> {
       borderAi: borderAi ?? this.borderAi,
       aiSoft: aiSoft ?? this.aiSoft,
       error: error ?? this.error,
+      errorBorder: errorBorder ?? this.errorBorder
     );
   }
 
@@ -124,6 +128,7 @@ class AppThemeColors extends ThemeExtension<AppThemeColors> {
       borderAi: Color.lerp(borderAi, other.borderAi, t)!,
       aiSoft: Color.lerp(aiSoft, other.aiSoft, t)!,
       error: Color.lerp(error, other.error, t)!,
+      errorBorder: Color.lerp(errorBorder,other.errorBorder,t)!
     );
   }
 }

@@ -74,12 +74,18 @@
   },
   "profile": {
     "title": "الملف الشخصي",
-    "account": "الحساب",
     "orders": "طلباتي",
-    "settings": "الإعدادات",
     "logout": "تسجيل الخروج",
     "language": "اللغة",
-    "dark_mode": "الوضع الداكن"
+    "shipping_address": "عنوان الشحن",
+    "payment_methods": "طرق الدفع",
+    "sign_in": "تسجيل الدخول",
+    "sign_in_subtitle": "سجل الدخول للوصول إلى حسابك.",
+    "edit": "تعديل",
+    "addresses": "عناويني",
+    "push_notifications": "الإشعارات",
+    "english": "الإنجليزية",
+    "arabic": "العربية"
   },
   "cart": {
     "title": "العربة",
@@ -87,7 +93,12 @@
     "checkout": "إتمام الشراء",
     "total": "الإجمالي",
     "subtotal": "المجموع الفرعي",
-    "shipping": "الشحن"
+    "shipping": "التوصيل",
+    "summary": "ملخص الطلب",
+    "promo_code": "كود الخصم",
+    "apply": "تطبيق",
+    "discount": "الخصم",
+    "free": "مجاني"
   },
   "ai": {
     "title": "ذكاء ستار تيك",

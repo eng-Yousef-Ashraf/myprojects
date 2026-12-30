@@ -35,6 +35,7 @@ class AppTheme  {
         borderAi: AppColors.lightBorderAi,
         aiSoft: AppColors.lightAiSoft,
         error: AppColors.lightError,
+        errorBorder:AppColors.lightErrorBorder
       ),
     ],
   );
@@ -71,6 +72,7 @@ class AppTheme  {
         borderAi: AppColors.darkBorderAi,
         aiSoft: AppColors.darkAiSoft,
         error: AppColors.darkError,
+        errorBorder:AppColors.darkErrorBorder
       ),
     ],
   );

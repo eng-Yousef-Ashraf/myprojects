@@ -1,122 +1,77 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router';
+import StoreProvider from './store/StoreProvider';
+import DashboardLayout from './layouts/DashboardLayout';
+import AuthPage from './pages/auth/AuthPage';
+import CustomerHome from './pages/customer/CustomerHome';
+import SellerDashboard from './pages/seller/SellerDashboard';
+import MyDevices from './pages/seller/MyDevices';
+import DeviceForm from './pages/seller/DeviceForm';
+import Discounts from './pages/seller/Discounts';
+import NewDiscount from './pages/seller/NewDiscount';
+import AdminDashboard from './pages/admin/AdminDashboard';
+import DeviceList from './pages/admin/DeviceList';
+import ProductDetails from './pages/admin/ProductDetails';
+import ReviewDevice from './pages/admin/ReviewDevice';
+import Sellers from './pages/admin/Sellers';
+import Customers from './pages/admin/Customers';
+import Analytics from './pages/admin/Analytics';
+import Profile from './pages/admin/Profile';
+import Money from './pages/shared/Money';
+import Orders from './pages/shared/Orders';
+import OrderDetails from './pages/shared/OrderDetails';
+import Notifications from './pages/shared/Notifications';
+import Settings from './pages/shared/Settings';
 
-function App() {
-  const [count, setCount] = useState(0)
+// Pages both roles have.
+const shared = (role) => (
+  <>
+    <Route path="orders" element={<Orders role={role} />} />
+    <Route path="orders/:orderId" element={<OrderDetails role={role} />} />
+    <Route path="notifications" element={<Notifications role={role} />} />
+    <Route path="settings" element={<Settings role={role} />} />
+  </>
+);
 
+export default function App() {
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+    <StoreProvider>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<CustomerHome />} />
+          <Route path="/login" element={<AuthPage />} />
+          <Route path="/register" element={<AuthPage key="register" register />} />
+          <Route path="/seller/login" element={<Navigate to="/login" replace />} />
+          <Route path="/seller/register" element={<Navigate to="/register" replace />} />
+          <Route path="/admin/login" element={<Navigate to="/login" replace />} />
 
-      <div className="ticks"></div>
+          <Route path="/seller" element={<DashboardLayout role="seller" />}>
+            <Route index element={<SellerDashboard />} />
+            <Route path="devices" element={<MyDevices />} />
+            <Route path="devices/new" element={<DeviceForm key="new" />} />
+            <Route path="devices/:id" element={<DeviceForm key="edit" />} />
+            <Route path="discounts" element={<Discounts />} />
+            <Route path="discounts/new" element={<NewDiscount />} />
+            <Route path="earnings" element={<Money role="seller" />} />
+            {shared('seller')}
+          </Route>
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+          <Route path="/admin" element={<DashboardLayout role="admin" />}>
+            <Route index element={<AdminDashboard />} />
+            <Route path="approvals" element={<DeviceList key="approvals" mode="approvals" />} />
+            <Route path="approvals/:id" element={<ReviewDevice />} />
+            <Route path="listings" element={<DeviceList key="listings" mode="listings" />} />
+            <Route path="listings/:id" element={<ProductDetails />} />
+            <Route path="customers" element={<Customers />} />
+            <Route path="sellers" element={<Sellers />} />
+            <Route path="commissions" element={<Money role="admin" />} />
+            <Route path="analytics" element={<Analytics />} />
+            <Route path="profile" element={<Profile />} />
+            {shared('admin')}
+          </Route>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </BrowserRouter>
+    </StoreProvider>
+  );
 }
-
-export default App
